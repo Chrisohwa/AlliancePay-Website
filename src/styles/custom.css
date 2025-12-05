@@ -1,0 +1,60 @@
+/*
+  SF Pro Display is a proprietary font. For reliable loading in production
+  self-host the font files under /public/fonts/SF-Pro-Display/ and uncomment
+  the @font-face rules below. If you prefer to keep using the CDN import,
+  make sure the CDN allows hotlinking and that no CSP blocks it.
+*/
+
+/* Example self-hosted @font-face (place .woff2 files in public/fonts/SF-Pro-Display/) */
+/*
+@font-face {
+  font-family: "SF Pro Display";
+  src: url('/fonts/SF-Pro-Display/SFProDisplay-Regular.woff2') format('woff2'),
+       url('/fonts/SF-Pro-Display/SFProDisplay-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "SF Pro Display";
+  src: url('/fonts/SF-Pro-Display/SFProDisplay-Bold.woff2') format('woff2'),
+       url('/fonts/SF-Pro-Display/SFProDisplay-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+*/
+
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.cdnfonts.com/css/sf-pro-display");
+
+html {
+  scroll-behavior: smooth;
+}
+/* Chrome, Safari, and Opera */
+::-webkit-scrollbar {
+  width: 0;
+  border-radius: 8px;
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: transparent;
+}
+
+.no_scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.no_scroller {
+  overflow-x: scroll;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  position: relative;
+}
+
+.full_width {
+  width: 100vw;
+  margin-left: calc((100% - 100vw) / 2);
+  margin-right: calc((100% - 100vw) / 2);
+}
